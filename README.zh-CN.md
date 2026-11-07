@@ -372,6 +372,12 @@
     - 论文链接：[arXiv](https://arxiv.org/abs/2206.01670)
 
 #### 高级推理与前沿进展
+
++ **MJev-Spatial: System One Spatial Intelligence via Native Attention Matching**
+    - 发表：arXiv 2026
+    - 亮点：对有序视觉观测进行空间候选分类，并在由第一人称室内视频构建的 VSI-Bench 上评测；输出空间选择、数值与二维点位。
+    - 论文链接：[arXiv](https://arxiv.org/abs/2610.22276) | [Code](https://github.com/Fr0zenCrane/MJev-Spatial)
+
 +  **EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding**
     - 发表：ECCV 2026
     - 亮点：首个针对第一人称视频流式交互理解的综合基准，包含1,997个独特视频，总时长165小时，约4,800个QA对。
@@ -1349,6 +1355,22 @@
     - 论文链接：[CVF](https://openaccess.thecvf.com/content_CVPR2024/html/Wang_Grounded_Question-Answering_in_Long_Egocentric_Videos_CVPR_2024_paper.html)
 
 #### 2.9.4 实时流处理与主动交互
+
++ **OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction**
+    - 发表：arXiv 2026
+    - 亮点：通过带时间戳的分层描述记忆与响应状态转换学习，支持因果在线感知、历史问答和主动流式响应。
+    - 论文链接：[arXiv](https://arxiv.org/abs/2610.01762) | [Code](https://github.com/MCG-NJU/OneStreamer)
+
++ **VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding**
+    - 发表：arXiv 2026
+    - 亮点：利用 I3D-ViT 时空编码与自适应帧分辨率，支持高效离线视频理解与主动在线视频问答。
+    - 论文链接：[arXiv](https://arxiv.org/abs/2607.14935) | [Code](https://github.com/MCG-NJU/VideoChat3)
+
++ **JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence**
+    - 发表：arXiv 2026
+    - 亮点：8B 视觉优先交互模型逐秒选择沉默、回应或转交后台任务，并提供完整的并行流式交互系统。
+    - 论文链接：[arXiv](https://arxiv.org/abs/2606.14777) | [Code](https://github.com/jd-opensource/JoyAI-VL-Interaction)
+
 +  **Vinci2: Providing Proactive Assistance in Continuous Egocentric Videos**
     - 发表：ECCV 2026
     - 亮点：将端侧助手Vinci从被动响应推进到主动，提出EgoServe，首个大规模主动辅助基准，包含10个类别的3,000+个服务实例。提出EgoMemo，一个免训练的记忆增强智能体。
