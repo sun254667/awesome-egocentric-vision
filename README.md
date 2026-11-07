@@ -372,6 +372,12 @@ Combines large language models with first-person vision to achieve advanced cogn
     - Paper Link: [arXiv](https://arxiv.org/abs/2206.01670)
 
 #### Advanced Reasoning & Cutting-edge Advances
+
++ **MJev-Spatial: System One Spatial Intelligence via Native Attention Matching**
+    - Publication: arXiv 2026
+    - Highlights: Spatial candidate classification over ordered visual observations; evaluated on video-based VSI-Bench built from egocentric indoor recordings.
+    - Paper Link: [arXiv](https://arxiv.org/abs/2610.22276) | [Code](https://github.com/Fr0zenCrane/MJev-Spatial)
+
 +  **EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding**
     - Publication: ECCV 2026
     - Highlights: The first comprehensive benchmark for egocentric video reasoning in streaming settings, designed to evaluate VLMs on streaming interaction understanding. Contains 1,997 unique videos spanning 165 hours and ~4,800 QA pairs
@@ -542,6 +548,11 @@ Combines large language models with first-person vision to achieve advanced cogn
 
 ### 2.4 Long-form Video Understanding & Structured Reasoning
 Processes ultra-long first-person videos at the hour or even day level, with core challenges including long-term dependency modeling, memory retrieval and information summarization. This section also covers scene graph-based structured representations for long-form video reasoning.
+
++  **TimeLens2: Generalist Video Temporal Grounding with Multimodal LLMs**
+    - Publication: arXiv 2026
+    - Highlights: Generalist temporal grounding across seven settings, including long and egocentric video; uses verified SFT and temporal-grounding GRPO.
+    - Paper Link: [arXiv](https://arxiv.org/abs/2607.17423) · [Code](https://github.com/MCG-NJU/TimeLens2)
 
 +  **LongEgoRefer: A Benchmark for Long-Form Egocentric Video Referring Expression Comprehension**
     - Publication: arXiv 2026
@@ -1344,6 +1355,22 @@ Focused on building first-person step-by-step AI assistants that support users i
     - Paper Link: [CVF](https://openaccess.thecvf.com/content_CVPR2024/html/Wang_Grounded_Question-Answering_in_Long_Egocentric_Videos_CVPR_2024_paper.html)
 
 #### 2.9.4 Real-time Streaming & Proactive Interaction
+
++ **OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction**
+    - Publication: arXiv 2026
+    - Highlights: Timestamped hierarchical caption memory and learned response-state transitions support causal perception, historical QA and proactive streaming responses.
+    - Paper Link: [arXiv](https://arxiv.org/abs/2610.01762) | [Code](https://github.com/MCG-NJU/OneStreamer)
+
++ **VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding**
+    - Publication: arXiv 2026
+    - Highlights: I3D-ViT spatiotemporal tokenization and adaptive frame resolution support efficient offline understanding and proactive online video QA.
+    - Paper Link: [arXiv](https://arxiv.org/abs/2607.14935) | [Code](https://github.com/MCG-NJU/VideoChat3)
+
++ **JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence**
+    - Publication: arXiv 2026
+    - Highlights: An 8B vision-first interaction model chooses silence, response or delegation each second, with a complete concurrent streaming system.
+    - Paper Link: [arXiv](https://arxiv.org/abs/2606.14777) | [Code](https://github.com/jd-opensource/JoyAI-VL-Interaction)
+
 +  **Vinci2: Providing Proactive Assistance in Continuous Egocentric Videos**
     - Publication: ECCV 2026
     - Highlights: Advances on-device assistant Vinci from reactive response toward proactivity. Presents EgoServe, the first large-scale benchmark for proactive assistance with 3,000+ service instances across 10 categories. Proposes EgoMemo, a training-free memory-augmented agent
