@@ -1127,6 +1127,11 @@
     - 亮点：提出世界‑语言‑动作（WLA）模型作为一类新的具身基础模型。WLA以文本指令、图像和机器人状态为输入，联合预测文本子任务、子目标图像和机器人动作。利用大量第一人称视频进行世界建模和语言推理能力，处理复杂长时任务。
     - 论文链接：[arXiv](https://arxiv.org/abs/2606.05979)
 
++  **Zero-shot World Models Are Developmentally Efficient Learners**
+    - 发表：arXiv 2026
+    - 亮点：BabyZWM 从一名儿童的第一人称视频中学习，通过视觉干预零样本推断运动、深度和物体边界。
+    - 论文链接：[arXiv](https://arxiv.org/abs/2604.10333) | [代码](https://github.com/awwkl/ZWM)
+
 +  **PlayerOne: Egocentric World Simulator**
     - 发表：NeurIPS 2025
     - 亮点：首个逼真的开放世界第一人称模拟器，支持无限制自由探索和完全运动控制。

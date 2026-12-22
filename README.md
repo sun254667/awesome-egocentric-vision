@@ -1127,6 +1127,11 @@ Learns the evolution rules of environments from first-person observations, enabl
     - Highlights: Proposes world-language-action (WLA) models as a new class of embodied foundation models. WLA takes textual instructions, images, and robot states as inputs to jointly predict textual subtasks, subgoal images, and robot actions. Leverages extensive egocentric videos for world modeling and language reasoning capacities for complex long-horizon tasks
     - Paper Link: [arXiv](https://arxiv.org/abs/2606.05979)
 
++  **Zero-shot World Models Are Developmentally Efficient Learners**
+    - Publication: arXiv 2026
+    - Highlights: BabyZWM learns from one child’s first-person video and uses visual interventions to estimate motion, depth and object boundaries without task-specific training.
+    - Paper Link: [arXiv](https://arxiv.org/abs/2604.10333) | [Code](https://github.com/awwkl/ZWM)
+
 +  **PlayerOne: Egocentric World Simulator**
     - Publication: NeurIPS 2025
     - Highlights: First photorealistic open-world egocentric simulator supporting unrestricted free exploration and full motion control
