@@ -523,6 +523,7 @@
 | Minerva-Ego | 2026 | 1,160个QA / 156个视频 | 时空推理轨迹 | [GitHub](https://github.com/google-deepmind/neptune) |
 | EgoEverything | 2026 | 100+小时 / 5K+ MCQ | 长上下文AR视频QA | [arXiv](https://arxiv.org/abs/2604.08342) |
 | EgoEsportsQA | 2026 | 1,745个QA对 | 电竞视频QA、推理 | [arXiv](https://arxiv.org/abs/2604.12320) |
+| GameplayQA | 2026 | 2.4K个QA / 9款游戏 | 第一人称游戏视频QA、跨视角推理 | [Hugging Face](https://huggingface.co/datasets/wangyz1999/GameplayQA) |
 | MyEgo | 2026 | 541个长视频 / 5K个QA | 个性化视频QA | [GitHub](https://github.com/Ryougetsu3606/MyEgo) |
 | LifeDialBench / EgoMem | 2026 | 生活日志记忆 | 在线评估 | [GitHub](https://github.com/qys77714/LifeDialBench) |
 | Ego2Web | 2026 | 500个视频‑指令对 | 第一人称视频接地网络代理 | [Hugging Face](https://huggingface.co/datasets/Shoubin/Ego2Web) |

@@ -523,6 +523,7 @@ Combines large language models with first-person vision to achieve advanced cogn
 | Minerva-Ego | 2026 | 1,160 QA / 156 videos | Spatio-temporal reasoning trajectory | [GitHub](https://github.com/google-deepmind/neptune) |
 | EgoEverything | 2026 | 100+ h / 5K+ MCQs | Long-context AR video QA | [arXiv](https://arxiv.org/abs/2604.08342) |
 | EgoEsportsQA | 2026 | 1,745 QA pairs | Esports video QA, Reasoning | [arXiv](https://arxiv.org/abs/2604.12320) |
+| GameplayQA | 2026 | 2.4K QA / 9 games | First-person gameplay video QA, Cross-POV reasoning | [Hugging Face](https://huggingface.co/datasets/wangyz1999/GameplayQA) |
 | MyEgo | 2026 | 541 long videos / 5K QA | Personalized video QA | [GitHub](https://github.com/Ryougetsu3606/MyEgo) |
 | LifeDialBench / EgoMem | 2026 | Life logging memory | Online Evaluation | [GitHub](https://github.com/qys77714/LifeDialBench) |
 | Ego2Web | 2026 | 500 video-instruction pairs | Egocentric video grounded web agent | [Hugging Face](https://huggingface.co/datasets/Shoubin/Ego2Web) |
